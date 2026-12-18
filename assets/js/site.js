@@ -38,7 +38,7 @@
 
   // ── Formulario de contacto (Web3Forms) ──────────────────
   const FORM_ENDPOINT = 'https://api.web3forms.com/submit';
-  const FALLBACK_EMAIL = 'testerorbix@gmail.com';
+  const FALLBACK_EMAIL = 'pixoramain@gmail.com';
   const form = document.getElementById('my-form');
   const successBox = document.querySelector('[data-fs-success]');
   const errorBox = document.querySelector('[data-fs-error]');
