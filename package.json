@@ -1,0 +1,15 @@
+{
+  "name": "intrapcsolutions-web",
+  "private": true,
+  "description": "Sitio estático de intrapcsolutions.com. Sólo la escena 3D del home necesita compilarse.",
+  "scripts": {
+    "build": "esbuild src/scene/main.js --bundle --minify --format=esm --target=es2020 --legal-comments=eof --outfile=assets/js/scene.js",
+    "watch": "npm run build -- --watch"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  }
+}
